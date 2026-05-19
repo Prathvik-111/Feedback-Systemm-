@@ -1,4 +1,4 @@
-#FEEDBACK SYSTEM
+
 Workflow of the Feedback System
 User Access – Users choose either anonymous mode or login/register mode.
 Authentication – Registered users log in securely, while anonymous users proceed directly to the feedback form.
